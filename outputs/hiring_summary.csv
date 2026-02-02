@@ -1,0 +1,16 @@
+candidate_name,role_name,fit_percentage,hiring_decision
+Aman,"Data Analyst",75.00,Hire
+Pooja,"Data Analyst",75.00,Hire
+Sahil," Data Scientist",75.00,Hire
+Aman,"Bussiness Analyst",66.67,Train
+Rohit,"Bussiness Analyst",66.67,Train
+Pooja,"Bussiness Analyst",66.67,Train
+Aman," Data Scientist",50.00,Train
+Rohit,"Data Analyst",50.00,Train
+Neha,"Data Analyst",50.00,Train
+Sahil,"Data Analyst",50.00,Train
+Neha,"Bussiness Analyst",33.33,Reject
+Sahil,"Bussiness Analyst",33.33,Reject
+Rohit," Data Scientist",25.00,Reject
+Neha," Data Scientist",25.00,Reject
+Pooja," Data Scientist",25.00,Reject
